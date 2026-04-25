@@ -1,0 +1,39 @@
+:root {
+  --primary: #10b981;
+  --primary-dark: #059669;
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --border-radius: 12px;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+body {
+    font-family: 'Inter', sans-serif !important;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.MuiButton-root {
+    text-transform: none !important;
+    border-radius: var(--border-radius) !important;
+    font-family: 'Inter', sans-serif !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.MuiButton-root:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md) !important;
+}
